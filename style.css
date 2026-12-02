@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
 
 *{box-sizing:border-box}
@@ -262,7 +263,7 @@ h1{
 .floating-note b{color:#e8efff}
 .note-icon{font-size:21px;color:var(--cyan)}
 .note-top{top:65px;right:0}
-.note-bottom{bottom:130px;left:-10px}
+.note-bottom{bottom:50px;left:0}
 .purple{color:var(--purple)}
 
 .orbit{
@@ -656,30 +657,6 @@ h1{
 .setup-panel .monitor,
 .setup-panel .desk-line{display:none}
 
-/* FIX: gaming photo cards must stack and never overlap */
-.gaming-visual{
-  display:grid;
-  grid-template-columns:minmax(0,1fr);
-  gap:18px;
-  align-content:start;
-}
-
-.gaming-visual>.visual-panel{
-  position:relative!important;
-  inset:auto!important;
-  top:auto!important;
-  right:auto!important;
-  bottom:auto!important;
-  left:auto!important;
-  transform:none!important;
-  margin:0!important;
-  width:100%!important;
-  max-width:100%!important;
-}
-
-.gaming-visual>.photo-panel{height:260px}
-.gaming-visual>.setup-panel{height:240px}
-
 @media(max-width:800px){
   .nav-links{gap:15px}
   .hero{gap:25px;min-height:570px}
@@ -723,7 +700,7 @@ h1{
     width:215px;
   }
   .note-top{top:20px;right:5px}
-  .note-bottom{bottom:100px;left:5px}
+  .note-bottom{bottom:15px;left:5px}
   .floating-note{max-width:135px;padding:8px;font-size:8px}
   .orbit-one{width:290px;height:200px}
   .orbit-two{width:260px;height:340px}
@@ -753,8 +730,6 @@ h1{
   }
   .site-footer>span{line-height:1.8}
   .photo-panel{height:210px}
-  .gaming-visual>.photo-panel{height:210px}
-  .gaming-visual>.setup-panel{height:210px}
 }
 
 @media(max-width:380px){
