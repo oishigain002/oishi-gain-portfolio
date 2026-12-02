@@ -1,16 +1,27 @@
-const menuButton = document.querySelector(".menu-toggle");
+
+// Mobile navigation
+const menuToggle = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector("#navLinks");
 
-menuButton.addEventListener("click", () => {
-  const isOpen = navLinks.classList.toggle("open");
-  menuButton.setAttribute("aria-expanded", String(isOpen));
-});
+if (menuToggle && navLinks) {
+  menuToggle.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("open");
 
-document.querySelectorAll(".nav-links a").forEach((link) => {
-  link.addEventListener("click", () => {
-    navLinks.classList.remove("open");
-    menuButton.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
   });
-});
 
-document.querySelector("#year").textContent = new Date().getFullYear();
+  navLinks.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+
+      menuToggle.setAttribute("aria-expanded", "false");
+    });
+  });
+}
+
+// Automatically update copyright year
+const year = document.querySelector("#year");
+
+if (year) {
+  year.textContent = new Date().getFullYear();
+}
