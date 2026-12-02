@@ -1,22 +1,35 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Oishi Gain, Software Engineering student, technology enthusiast and esports participant.">
-  <title>Oishi Gain | Software Engineering & Esports</title>
+  <meta name="description" content="Oishi Gain — Software Engineering student at Daffodil International University, technology enthusiast and gamer.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Oishi Gain | Personal Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
   <header class="site-header">
-    <a class="brand" href="#home"><span class="brand-mark">OG</span><span>OISHI GAIN<span class="brand-sub">PORTFOLIO / 2026</span></span></a>
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <nav class="nav-links" id="navLinks">
-      <a href="#about">About</a><a href="#tech">Technology</a><a href="#projects">Projects</a><a href="#esports">Esports</a><a href="#contact" class="nav-contact">Contact ↗</a>
+    <a class="brand" href="#home" aria-label="Oishi Gain home">
+      <span class="brand-mark">OG</span>
+      <span class="brand-name">OISHI GAIN<span class="brand-sub">PERSONAL PORTFOLIO</span></span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#tech">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#esports">Gaming</a>
+      <a href="#contact" class="nav-contact">Contact <span>↗</span></a>
     </nav>
   </header>
 
@@ -24,105 +37,179 @@
     <section class="hero section-wrap" id="home">
       <div class="hero-copy">
         <p class="eyebrow"><span class="status-dot"></span> SOFTWARE ENGINEERING STUDENT · DIU</p>
-        <h1>Two worlds.<br><span class="gradient-text">One curious mind.</span></h1>
-        <p class="hero-lead">I'm <strong>Oishi Gain</strong> — exploring the world of software, AI-assisted game testing and competitive gaming. I enjoy learning how technology works and how people experience it.</p>
-        <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span>↘</span></a><a class="button button-quiet" href="#contact">Get in touch</a></div>
-        <div class="hero-meta"><span>BASED IN DHAKA, BANGLADESH</span><span>STUDENT ID · 251-35-558</span></div>
+        <h1>Curious mind.<br><span class="gradient-text">Always creating.</span></h1>
+        <p class="hero-lead">
+          Hi, I'm <strong>Oishi Gain</strong> — a Software Engineering student who enjoys
+          technology, gaming and discovering how things work. I'm building my skills one
+          project and one new challenge at a time.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
+          <a class="button button-quiet" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-meta">
+          <span><i class="meta-dot"></i> DHAKA, BANGLADESH</span>
+          <span>DIU · SOFTWARE ENGINEERING</span>
+        </div>
       </div>
       <div class="hero-visual">
-        <div class="portrait-frame"><img src="assets/oishi-profile.png" alt="Portrait of Oishi Gain"></div>
-        <div class="floating-note note-top"><span class="note-icon">⌘</span><span>BUILD / LEARN<br><b>REPEAT</b></span></div>
-        <div class="floating-note note-bottom"><span class="note-icon purple">◈</span><span>TECH × ESPORTS<br><b>MY TWO SIDES</b></span></div>
+        <div class="portrait-frame">
+          <img src="assets/oishi-profile.png" alt="Portrait of Oishi Gain">
+          <span class="portrait-label">A LITTLE ABOUT ME</span>
+        </div>
+        <div class="floating-note note-top"><span class="note-icon">⌘</span><span>LEARN<br><b>BUILD · REPEAT</b></span></div>
+        <div class="floating-note note-bottom"><span class="note-icon purple">◈</span><span>TECH × GAMING<br><b>TWO SIDES OF ME</b></span></div>
         <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
       </div>
     </section>
 
-    <section class="identity-strip section-wrap">
-      <div><span class="strip-label">01 / ACADEMIC</span><strong>Software Engineering</strong><small>Daffodil International University</small></div>
-      <div><span class="strip-label">02 / EXPERIENCE</span><strong>AI Game Testing</strong><small>Learning and testing since 2023</small></div>
-      <div><span class="strip-label">03 / COMMUNITY</span><strong>DIU Esports</strong><small>Event management involvement</small></div>
+    <section class="identity-strip section-wrap" aria-label="Profile highlights">
+      <div><span class="strip-label">01 / EDUCATION</span><strong>Software Engineering</strong><small>Daffodil International University</small></div>
+      <div><span class="strip-label">02 / INTERESTS</span><strong>Technology & Gaming</strong><small>Always exploring something new</small></div>
+      <div><span class="strip-label">03 / COMMUNITY</span><strong>DIU Esports</strong><small>Event and gaming activities</small></div>
     </section>
 
     <section class="content-section section-wrap" id="about">
-      <div class="section-heading"><p class="eyebrow">01 — INTRODUCTION</p><h2>A little about <span class="gradient-text">me.</span></h2></div>
+      <div class="section-heading">
+        <p class="eyebrow">01 — INTRODUCTION</p>
+        <h2>More than a <span class="gradient-text">student.</span></h2>
+        <p class="section-intro">A quick introduction to who I am and what I enjoy.</p>
+      </div>
       <div class="about-grid">
-        <div class="about-main"><p class="large-copy">I am a Software Engineering student at Daffodil International University with an interest in the intersection of technology, interactive experiences and gaming.</p><p>My academic journey helps me build a foundation in programming, problem-solving, databases, web technologies and operating systems. Outside the classroom, I have been involved in AI-related game testing since 2023 and DIU esports event activities.</p><p>I see both sides as connected: software is not only about writing code; it is also about understanding systems, testing experiences and working with people.</p></div>
-        <div class="profile-facts">
+        <div class="about-main">
+          <p class="large-copy">
+            I'm studying Software Engineering at Daffodil International University.
+            I like learning how technology works and finding creative ways to use it.
+          </p>
+          <p>
+            My studies introduce me to programming, databases, web development and
+            software design. I enjoy practical learning, experimenting with tools and
+            improving through new challenges.
+          </p>
+          <p>
+            Outside class, gaming is a big part of my interests. I've also been involved
+            in AI-related game testing and DIU esports activities. For me, technology and
+            gaming are two interests that often meet.
+          </p>
+          <div class="interest-tags">
+            <span>Problem solving</span><span>PC & Linux</span><span>Gaming</span><span>Learning</span>
+          </div>
+        </div>
+        <aside class="profile-facts">
           <div class="fact"><span>UNIVERSITY</span><b>Daffodil International University</b></div>
           <div class="fact"><span>DEPARTMENT</span><b>Software Engineering</b></div>
           <div class="fact"><span>BATCH / SECTION</span><b>44 / G1</b></div>
           <div class="fact"><span>LOCATION</span><b>Dhaka, Bangladesh</b></div>
-        </div>
+        </aside>
       </div>
     </section>
 
     <section class="content-section tech-section" id="tech">
       <div class="section-wrap">
-        <div class="section-heading"><p class="eyebrow">02 — ACADEMIC SIDE</p><h2>Learning to <span class="gradient-text">build.</span></h2><p class="section-intro">My current learning areas and the tools I have been introduced to through coursework and practice.</p></div>
-        <div class="skill-grid">
-          <article class="skill-card"><span class="card-index">01</span><div class="skill-icon">{"}"}</div><h3>Programming</h3><p>C · C++ · Java</p><small>Programming fundamentals, logic, data structures and object-oriented concepts.</small></article>
-          <article class="skill-card"><span class="card-index">02</span><div class="skill-icon">⌘</div><h3>Web Development</h3><p>HTML · CSS · JavaScript</p><small>Building page structures, styling responsive layouts and adding basic interactivity.</small></article>
-          <article class="skill-card"><span class="card-index">03</span><div class="skill-icon">▤</div><h3>Databases</h3><p>SQL · MySQL concepts</p><small>Relational databases, ER diagrams, normalization and queries.</small></article>
-          <article class="skill-card"><span class="card-index">04</span><div class="skill-icon">⌁</div><h3>Systems & Tools</h3><p>Linux · Git basics · VS Code</p><small>Command-line practice, development tools and learning version control.</small></article>
-          <article class="skill-card"><span class="card-index">05</span><div class="skill-icon">✳</div><h3>AI Tools</h3><p>AI-assisted workflows</p><small>Using AI for brainstorming, learning support, code explanations and debugging, with human review.</small></article>
-          <article class="skill-card"><span class="card-index">06</span><div class="skill-icon">◎</div><h3>Software Concepts</h3><p>Analysis · Design · Testing</p><small>System analysis, diagrams, documentation and structured problem-solving.</small></article>
+        <div class="section-heading">
+          <p class="eyebrow">02 — WHAT I'M LEARNING</p>
+          <h2>My tech <span class="gradient-text">toolkit.</span></h2>
+          <p class="section-intro">The subjects and tools I'm exploring through university and personal practice.</p>
         </div>
-        <p class="small-note">Skill levels are intentionally not represented as expert ratings. This portfolio describes areas I have studied and continue to develop.</p>
+        <div class="skill-grid">
+          <article class="skill-card"><span class="card-index">01</span><div class="skill-icon">{ }</div><h3>Programming</h3><p>C · C++ · Java</p><small>Learning programming logic, fundamentals and data structures.</small></article>
+          <article class="skill-card"><span class="card-index">02</span><div class="skill-icon">⌘</div><h3>Web Development</h3><p>HTML · CSS · JavaScript</p><small>Creating web pages, styling layouts and adding interactivity.</small></article>
+          <article class="skill-card"><span class="card-index">03</span><div class="skill-icon">▤</div><h3>Databases</h3><p>SQL · MySQL</p><small>Exploring relational databases, queries and normalization.</small></article>
+          <article class="skill-card"><span class="card-index">04</span><div class="skill-icon">⌁</div><h3>Systems & Tools</h3><p>Linux · Git · VS Code</p><small>Practising command-line tools and development workflows.</small></article>
+          <article class="skill-card"><span class="card-index">05</span><div class="skill-icon">✳</div><h3>AI Tools</h3><p>AI-assisted learning</p><small>Using AI tools to explore ideas, understand concepts and debug.</small></article>
+          <article class="skill-card"><span class="card-index">06</span><div class="skill-icon">◎</div><h3>Software Design</h3><p>UML · Analysis · Testing</p><small>Learning to understand requirements and design software systems.</small></article>
+        </div>
+        <p class="small-note">I'm still learning and improving — this list represents my current areas of study, not expert-level claims.</p>
       </div>
     </section>
 
     <section class="content-section section-wrap" id="projects">
-      <div class="section-heading"><p class="eyebrow">03 — SELECTED ACADEMIC WORK</p><h2>Ideas into <span class="gradient-text">systems.</span></h2><p class="section-intro">A selection of academic work and project experience. Details can be expanded as each project is finalized.</p></div>
+      <div class="section-heading">
+        <p class="eyebrow">03 — SELECTED WORK</p>
+        <h2>Learning by <span class="gradient-text">doing.</span></h2>
+        <p class="section-intro">A couple of projects that reflect what I've been learning.</p>
+      </div>
       <div class="project-list">
         <article class="project-card">
-          <div class="project-number">01</div><div class="project-body"><div class="project-tags"><span>CAPSTONE / ACADEMIC</span><span>SYSTEM ANALYSIS & DESIGN</span></div><h3>Smart Home Automation & Energy Optimization</h3><p>An academic project concept focused on connected home devices, monitoring and more efficient energy use. My related coursework involved understanding the system, its users, requirements and design diagrams.</p><div class="tag-row"><span>IoT Concepts</span><span>System Design</span><span>DFD / UML</span><span>Documentation</span></div></div><div class="project-arrow">↗</div>
+          <div class="project-number">01</div>
+          <div class="project-body">
+            <div class="project-tags"><span>ACADEMIC PROJECT</span><span>SYSTEM ANALYSIS & DESIGN</span></div>
+            <h3>Smart Home Automation & Energy Optimization</h3>
+            <p>An academic project concept about connected home devices, monitoring and efficient energy use. I worked on understanding its requirements and representing the system through design diagrams.</p>
+            <div class="tag-row"><span>IoT Concepts</span><span>System Design</span><span>DFD / UML</span><span>Documentation</span></div>
+          </div>
+          <span class="project-arrow">↗</span>
         </article>
         <article class="project-card">
-          <div class="project-number">02</div><div class="project-body"><div class="project-tags"><span>WEB DEVELOPMENT</span><span>PERSONAL PROJECT</span></div><h3>Personal Portfolio Website</h3><p>This portfolio is a practical web development assignment built with HTML, CSS and JavaScript. It brings together my academic interests and esports experience in one responsive website.</p><div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive Design</span></div></div><div class="project-arrow">↗</div>
+          <div class="project-number">02</div>
+          <div class="project-body">
+            <div class="project-tags"><span>PERSONAL PROJECT</span><span>WEB DEVELOPMENT</span></div>
+            <h3>Personal Portfolio Website</h3>
+            <p>This website is my personal portfolio, built to bring together my education, interests, projects and gaming experiences in one place.</p>
+            <div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive Design</span></div>
+          </div>
+          <span class="project-arrow">↗</span>
         </article>
       </div>
-      <p class="small-note">Project descriptions should be updated to match your exact contribution and final project scope before submission.</p>
     </section>
 
     <section class="esports-section" id="esports">
       <div class="section-wrap esports-layout">
-        <div class="esports-copy"><p class="eyebrow">04 — GAMING SIDE</p><h2>Beyond the<br><span class="gradient-text">classroom.</span></h2><p class="large-copy">Gaming is more than play for me. It is a space to observe systems, test experiences, collaborate and learn under pressure.</p>
-          <div class="experience-item"><span class="experience-year">2023 — PRESENT</span><div><h3>AI Game Testing</h3><p>Involved in AI-related game testing since 2023. This experience has developed my curiosity about game behaviour, player experience and quality.</p></div></div>
-          <div class="experience-item"><span class="experience-year">DIU ESPORTS</span><div><h3>Event Manager</h3><p>Participated in DIU esports event management, contributing to the coordination and delivery of gaming activities.</p></div></div>
-          <div class="experience-item"><span class="experience-year">VALORANT / LAN</span><div><h3>Hero Gaming Cafe</h3><p>Participated in a Valorant LAN gaming experience at Hero Gaming Cafe — an opportunity to experience competitive play in a local gaming environment.</p></div></div>
+        <div class="esports-copy">
+          <p class="eyebrow">04 — OUTSIDE THE CLASSROOM</p>
+          <h2>Game on.<br><span class="gradient-text">Keep learning.</span></h2>
+          <p class="large-copy">Gaming brings together competition, teamwork, creativity and technology — all things I enjoy.</p>
+          <div class="experience-item"><span class="experience-year">2023 — PRESENT</span><div><h3>AI-related Game Testing</h3><p>Exploring game behaviour and player experience through AI-related game testing.</p></div></div>
+          <div class="experience-item"><span class="experience-year">DIU ESPORTS</span><div><h3>Event Management</h3><p>Involved in DIU esports event activities and helping coordinate gaming events.</p></div></div>
+          <div class="experience-item"><span class="experience-year">VALORANT / LAN</span><div><h3>Hero Gaming Cafe</h3><p>A local Valorant LAN experience that let me enjoy competitive gaming with others.</p></div></div>
+          <div class="gamer-chip"><span class="gamer-chip-icon">✦</span><span><b>GAMER TAG</b><strong>SNOW</strong></span><span class="gamer-divider"></span><span><b>FAVOURITE</b><strong>VALORANT · JETT</strong></span></div>
         </div>
         <div class="gaming-visual">
-          <div class="visual-panel lan-panel photo-panel"><img src="assets/valorant-lan.png" alt="Oishi at a Valorant LAN gaming event at Hero Gaming Cafe"><div class="photo-shade"></div><div class="visual-top"><span>LAN EXPERIENCE</span><span>VALORANT / BD</span></div><div class="visual-caption">HERO GAMING CAFE<br><b>PLAY TOGETHER. COMPETE TO LEARN.</b></div></div>
-          <div class="visual-panel setup-panel"><div class="visual-top"><span>PERSONAL SETUP</span><span>FOCUS / PRACTICE / REPEAT</span></div><div class="visual-caption">MY GAMING SPACE</div></div>
-          <p class="small-note">A look at my personal gaming setup alongside my Valorant LAN experience.</p>
+          <div class="visual-panel lan-panel photo-panel">
+            <img src="assets/valorant-lan.png" alt="Oishi at a Valorant LAN gaming event at Hero Gaming Cafe">
+            <div class="photo-shade"></div>
+            <div class="visual-top"><span>LAN EXPERIENCE</span><span>VALORANT / BD</span></div>
+            <div class="visual-caption">HERO GAMING CAFE<br><b>PLAY. CONNECT. COMPETE.</b></div>
+          </div>
+          <div class="visual-panel setup-panel photo-panel">
+            <img src="assets/oishi-gaming-setup.png" alt="Oishi's personal gaming setup">
+            <div class="photo-shade"></div>
+            <div class="visual-top"><span>PERSONAL SETUP</span><span>MY GAMING SPACE</span></div>
+            <div class="visual-caption">FOCUS / PRACTICE / REPEAT</div>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="content-section section-wrap" id="journey">
-      <div class="section-heading"><p class="eyebrow">05 — MY JOURNEY</p><h2>Always <span class="gradient-text">in progress.</span></h2></div>
+      <div class="section-heading"><p class="eyebrow">05 — THE JOURNEY</p><h2>One step at a <span class="gradient-text">time.</span></h2></div>
       <div class="timeline">
-        <div class="timeline-item"><span>2023</span><div><h3>Started AI-related game testing</h3><p>Began exploring game testing and AI-related game experiences.</p></div></div>
-        <div class="timeline-item"><span>UNIVERSITY</span><div><h3>Software Engineering at DIU</h3><p>Developing foundations in programming, software concepts, databases and web technologies.</p></div></div>
-        <div class="timeline-item"><span>ONGOING</span><div><h3>Academic projects & esports activities</h3><p>Combining technical learning with event involvement and competitive gaming interests.</p></div></div>
+        <div class="timeline-item"><span>2023</span><div><h3>Started exploring game testing</h3><p>Began getting involved with AI-related game testing and game experiences.</p></div></div>
+        <div class="timeline-item"><span>UNIVERSITY</span><div><h3>Software Engineering at DIU</h3><p>Started building foundations in programming, software concepts and technology.</p></div></div>
+        <div class="timeline-item"><span>ONGOING</span><div><h3>Projects, practice & esports</h3><p>Continuing to learn, work on academic projects and take part in gaming activities.</p></div></div>
       </div>
     </section>
 
-    <section class="contact-section" id="contact"><div class="section-wrap contact-inner"><p class="eyebrow">06 — CONTACT</p><h2>Let's connect<br><span class="gradient-text">and create.</span></h2><p>Interested in technology, game testing, esports or collaboration? Feel free to reach out.</p><div class="contact-links">
-     <a href="https://mail.google.com/mail/?view=cm&fs=1&to=oishigain162@gmail.com"
-   class="button button-primary"
-   target="_blank">
-   Email me ↗
-</a> 
-      <a href="https://github.com/oishigain002" target="_blank" rel="noreferrer" class="button button-quiet">GitHub profile ↗</a>
-     <a href="https://www.linkedin.com/in/oishi-gain-485b63328/"
-   class="button button-secondary"
-   target="_blank" rel="noopener">
-   LinkedIn profile ↗
-</a>
-    </div><p class="small-note">Email: oishigain162@gmail.com · GitHub: github.com/oishigain002</p></div></section>
+    <section class="contact-section" id="contact">
+      <div class="section-wrap contact-inner">
+        <p class="eyebrow">06 — GET IN TOUCH</p>
+        <h2>Have an idea?<br><span class="gradient-text">Let's connect.</span></h2>
+        <p>I'm always happy to connect with people interested in technology, gaming and creative projects.</p>
+        <div class="contact-links">
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=oishigain162@gmail.com" class="button button-primary" target="_blank">Email me ↗</a>
+          <a href="https://github.com/oishigain002" target="_blank" rel="noreferrer" class="button button-quiet">GitHub profile ↗</a>
+          <a href="https://www.linkedin.com/in/oishi-gain-485b63328/" class="button button-secondary" target="_blank" rel="noopener">LinkedIn profile ↗</a>
+        </div>
+        <p class="small-note">Email: oishigain162@gmail.com · GitHub: github.com/oishigain002</p>
+      </div>
+    </section>
   </main>
-  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">OG</span><span>OISHI GAIN<span class="brand-sub">SOFTWARE × ESPORTS</span></span></a><span>© <span id="year"></span> Oishi Gain. Built with HTML, CSS & JavaScript.</span><a href="#home">BACK TO TOP ↑</a></footer>
+
+  <footer class="site-footer">
+    <a class="brand" href="#home"><span class="brand-mark">OG</span><span class="brand-name">OISHI GAIN<span class="brand-sub">SOFTWARE × ESPORTS</span></span></a>
+    <span>© <span id="year"></span> Oishi Gain. Made with curiosity.</span>
+    <a href="#home">BACK TO TOP ↑</a>
+  </footer>
   <script src="script.js"></script>
 </body>
 </html>
